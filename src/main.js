@@ -1,0 +1,11 @@
+import './components/app-shell.js';
+import './components/dashboard-overview.js';
+import './components/weekly-planner.js';
+import './components/shopping-board.js';
+import './components/recipe-library.js';
+import './components/household-helper.js';
+import './components/product-advisor.js';
+import './components/activity-planner.js';
+import './components/wellbeing-coach.js';
+import './components/knowledge-center.js';
+import './components/voice-console.js';

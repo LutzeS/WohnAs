@@ -1,0 +1,14 @@
+{
+  "name": "wohnas",
+  "version": "0.1.0",
+  "description": "WohnAs assistive web app prototype",
+  "type": "module",
+  "scripts": {
+    "test": "node tests/run-tests.js",
+    "start": "node server/index.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "ws": "^8.16.0"
+  }
+}
